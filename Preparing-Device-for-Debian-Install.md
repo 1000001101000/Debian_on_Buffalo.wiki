@@ -7,6 +7,12 @@
 
 
 # Download Installer Files for the Device #
+The installer files are organized by Debian version and architecture. My goal is to provide support for the current Stable and Oldstable releases where possible. The files from older versions may still be available won't be updated/supported. 
+
+For more infomration about the individual Debian versions see:
+[https://www.debian.org/releases/](https://www.debian.org/releases/)
+
+For LS200,LS400,TS1000 and TS3000 devices the installer files are found in the "installer-images/armhf-devices" 
 
 # Prepare the Device for the Install #
 ## Option 1: Load onto Device Running the Stock Firmware ##
