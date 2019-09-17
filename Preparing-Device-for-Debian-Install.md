@@ -26,10 +26,13 @@ The main advantages of this approach are:
 * Does not require connecting disks to another system
 * Requires less knowledge of partitioning, formatting and software raid.
 
+
 Some disadvantages are:
 * Requires a PC running java for acp_commander.
-* ACP commander does not work for all models/firmwares.
+* ACP commander does not work for all models/firmware versions.
 
+
+The steps are:
 1. Obtain a copy of acp_commander_cli.jar either from the Tools directory or from nas-central.org (defunct)
 2. Use acp-commander to find the device's IP address if needed.
 
@@ -48,10 +51,7 @@ Some disadvantages are:
 7. Copy the installer files from your PC using sftp or wget. You could also copy them to a network share on the device, then copy them to /boot from /mnt/disk.... or /mnt/array....
 
 
-
-
-
-
 ## Option 2: Load files onto device manually ##
+
 
  
