@@ -30,6 +30,27 @@ Some disadvantages are:
 * Requires a PC running java for acp_commander.
 * ACP commander does not work for all models/firmwares.
 
+1. Obtain a copy of acp_commander_cli.jar either from the Tools directory or from nas-central.org (defunct)
+2. Use acp-commander to find the device's IP address if needed.
+
+   `java -jar acp_commander_cli.jar -f`
+3. Use acp_commander to send the command "chmod -R 777 /boot"
+
+   `java -jar acp_commander_cli.jar -t <device ip address> -ip <device ip address> -c "chmod -R 777 /boot" -pw <your admin password>` 
+4. Use acp_commander to send the command "busybox telnetd &"
+
+   `java -jar acp_commander_cli.jar -t 192.168.1.184 -ip 192.168.1.184 -c "busybox telnetd &" -pw password`
+5. Connect to the device via telnet, the username is "admin" and the password is your admin password for the device.
+
+6. Navigate to the /boot directory.
+
+    `cd /boot`
+7. Copy the installer files from your PC using sftp or wget. You could also copy them to a network share on the device, then copy them to /boot from /mnt/disk.... or /mnt/array....
+
+
+
+
+
 
 ## Option 2: Load files onto device manually ##
 
