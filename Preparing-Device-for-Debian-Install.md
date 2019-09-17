@@ -14,6 +14,8 @@ For more infomration about the individual Debian versions see:
 
 For LS200,LS400,TS1000 and TS3000 devices the installer files are found in the "installer-images/armhf-devices" 
 
+For older devices (TS-XEL, etc) the installer files are found in the "installer-images/armel-devices" 
+
 # Prepare the Device for the Install #
 ## Option 1: Load onto Device Running the Stock Firmware ##
 
