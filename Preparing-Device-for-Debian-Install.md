@@ -16,6 +16,8 @@ For LS200,LS400,TS1000 and TS3000 devices the installer files are found in the "
 
 For older devices (TS-XEL, etc) the installer files are found in the "installer-images/armel-devices".
 
+Rename the files to the appropriate filenames, for most devices this is uImage.buffalo and initrd.buffalo. For the TS-XEL it is uImage-88f6281.buffalo and initrd.buffalo.
+
 # Prepare the Device for the Install #
 ## Option 1: Load onto Device Running the Stock Firmware ##
 This option involves replacing the stock firmware's boot files with the installer files. It assumes you already have the stock firmware installed on your device. You can find information about installing it if you don't already here:
