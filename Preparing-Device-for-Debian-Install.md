@@ -62,9 +62,11 @@ If you do not plan to re-use the partitions and raid arrays provided by the stoc
 * Must be formatted as EXT3 or EXT2 (Use EXT3)
 * Must be relatively small (1G is fine for most devices)
 
-
+Once the boot volume has been created, mount it and copy the boot files for the device to it. Examples will eventually be posted on a separate examples section.
 
    
+Once the installer files are in place, reboot your device to start the installer.
 
+You can also load the boot files via TFTP. The procedure for getting these devices to boot via TFTP varies a bit from device to device. I've linked to a decent article over at https://buffalonas.miraheze.org/wiki/Restoring_Stock_Firmware_via_TFTP
 
  
