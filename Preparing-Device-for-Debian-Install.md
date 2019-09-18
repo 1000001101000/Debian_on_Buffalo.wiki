@@ -54,6 +54,17 @@ The steps are:
 
 
 ## Option 2: Load files onto device manually ##
+If you do not plan to re-use the partitions and raid arrays provided by the stock firmware you will need to create a suitable boot volume. This must meet the following requirements.
+
+* Must be on a disk with a GPT or MBR partition table
+* Must be either the first partition or a raid1 array made up of only first partitions
+* If the volume is a raid1 array it must use metadata version 0.90
+* Must be formatted as EXT3 or EXT2 (Use EXT3)
+* Must be relatively small (1G is fine for most devices)
+
+
+
+   
 
 
  
