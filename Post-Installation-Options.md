@@ -13,4 +13,8 @@ To change it:
    
    `~# echo disk-activity > /sys/class/leds/led\:function\:white/trigger`  
 
+### Microcontroller Leds (all Terastations except TS1200D) ###
+This project included examples of how to set the LEDs via a python script.
+see: [https://github.com/1000001101000/Python_buffalo_libmicon](https://github.com/1000001101000/Python_buffalo_libmicon)  
+
 
