@@ -70,6 +70,26 @@ This project included examples of how to set the LEDs via a python script.
 see:  
 [https://github.com/1000001101000/Python_buffalo_libmicon](https://github.com/1000001101000/Python_buffalo_libmicon)  
 
+## Buttons and Drive Detection ##
+
+### GPIO Buttons and Drive Detection ###
+Buttons and drive detection are mapped the same way in the device trees. One way to use them is using something called TriggerHappy.
+
+Install TriggerHappy:  
+   `apt-get install triggerhappy`  
+  
+Events can be associated with buttons by running the following command and pushing buttons on the device.  
+   `thd --dump /dev/input/event*`     
+
+You can then setup thd to run certain scripts when a given button is pressed. see:  
+`http://manpages.ubuntu.com/manpages/bionic/man1/thd.1.html`  
+
+### Microcontroller Buttons (all Terastations except TS1200D) ###
+This project included examples of how to detect button presses via a python script.
+see:  
+[https://github.com/1000001101000/Python_buffalo_libmicon](https://github.com/1000001101000/Python_buffalo_libmicon)  
+
+
 ## RTC/ Hardware Clock ##
 Most of these devices have a RS5C372 realtime clock module (except LS200 and TS-XEL) but currently Debian does not include support for it in their kernel. To prevent the time from defaulting to 1/1/1970 the installer installs ntp and fake-hwclock to ensure the clock defaults to the time at the last shutdown and then updates from the internet.
 
