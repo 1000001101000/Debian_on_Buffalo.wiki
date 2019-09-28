@@ -91,7 +91,7 @@ see:
 
 ## Temperature Sensors ##
 For most newer devices the SoC has a built in temperature sensor whose values can be read with lmsensors:  
-   `~# sensors
+   `~# sensors`  
    `  armada_thermal-virtual-0`  
    `  Adapter: Virtual device`  
    `  temp1: +50.1°C  `  
