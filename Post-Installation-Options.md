@@ -89,6 +89,13 @@ This project included examples of how to detect button presses via a python scri
 see:  
 [https://github.com/1000001101000/Python_buffalo_libmicon](https://github.com/1000001101000/Python_buffalo_libmicon)  
 
+## Temperature Sensors ##
+For most newer devices the SoC has a built in temperature sensor whose values can be read with lmsensors:  
+   `~# sensors
+   `  armada_thermal-virtual-0`  
+   `  Adapter: Virtual device`  
+   `  temp1: +50.1°C  `  
+  
 
 ## RTC/ Hardware Clock ##
 Most of these devices have a RS5C372 realtime clock module (except LS200 and TS-XEL) but currently Debian does not include support for it in their kernel. To prevent the time from defaulting to 1/1/1970 the installer installs ntp and fake-hwclock to ensure the clock defaults to the time at the last shutdown and then updates from the internet.
