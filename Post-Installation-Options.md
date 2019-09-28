@@ -32,6 +32,17 @@
 
 **note: make certain any fstab entries you add are working properly before rebooting. If the system is unable to mount all the filesystems the default behavior is to stop the boot process. If this happens you'll need to remove the fstab entry (likely by connecting the drive to another system) to make the system bootable again. You can avoid this situation entirely by adding the "nofail" option so that system continues booting with out the filesystem or even the "noauto" option which requires you to manually mount it as needed. Personally, I just make sure to test my fstab entries whenever I make a change and manually fix the fstab if I get into trouble.
 
+##  Kernel Upgrades ##
+This version of the debian installer will download and install the latest version of all packages except the kernel.
+You can upgrade it to the latest version for the distro with:  
+   `apt-get upgrade linux-image-armmp`  
+  
+You will have to do this in the future when you want to update to the latest kernel.
+
+**note: updating the distro's kernel should be safe but installing the "backports" kernel requires additional steps. Since you are basically installing the kernel for a newer distro you also need the DTB files from that newer kernel (ie you need to put Buster's DTBS in /etc/flash-kernel/dtbs/ before trying to upgrade to the stretch-backports kernel).
+
+If something goes wrong with upgrading/installing a new kernel you can always connect the drive(s) to another system (or load the installer environment via TFTP, etc) and restore the uImage.buffalo.bak and initrd.buffalo.bak from the last working kernel.
+
 
 ## Using LEDs ##
 ### GPIO Leds ###
