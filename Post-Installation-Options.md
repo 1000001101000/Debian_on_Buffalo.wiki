@@ -43,6 +43,12 @@ You will have to do this in the future when you want to update to the latest ker
 
 If something goes wrong with upgrading/installing a new kernel you can always connect the drive(s) to another system (or load the installer environment via TFTP, etc) and restore the uImage.buffalo.bak and initrd.buffalo.bak from the last working kernel.
 
+## Setup Samba ##
+If your looking to use your device as a Samba server you'll need to do a bit of setup to get it working. The following seems to be a pretty good guide:  
+https://www.bleepingcomputer.com/forums/t/598615/a-simple-beginners-guide-to-setting-up-a-samba-share/
+  
+One helpful hint is that samba includes the testparm utility which will validate your smb.conf and display any error/warnings encountered trying to parse it.
+
 
 ## Using LEDs ##
 ### GPIO Leds ###
