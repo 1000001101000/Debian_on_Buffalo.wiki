@@ -96,6 +96,8 @@ For most newer devices the SoC has a built in temperature sensor whose values ca
    `  Adapter: Virtual device`  
    `  temp1: +50.1°C  `  
   
+For the TS-XEL and other older Terastations the temperature sensor is only accessible via the on-board microcontroller. see:  
+[https://github.com/1000001101000/Python_buffalo_libmicon](https://github.com/1000001101000/Python_buffalo_libmicon)   
 
 ## RTC/ Hardware Clock ##
 Most of these devices have a RS5C372 realtime clock module (except LS200 and TS-XEL) but currently Debian does not include support for it in their kernel. To prevent the time from defaulting to 1/1/1970 the installer installs ntp and fake-hwclock to ensure the clock defaults to the time at the last shutdown and then updates from the internet.
