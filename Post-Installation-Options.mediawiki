@@ -111,7 +111,8 @@ Most of these devices have a RS5C372 realtime clock module (except LS200 and TS-
 If you would like to use the RS5C372 you can enable it's support by compiling the appropriate kernel module (this is what I do for hardware testing). I created a script that automates the process of building and installing individual modules, it's published at:  
 
 [https://github.com/1000001101000/Debian_Module_Builder]
-  
+
+
 The required option is CONFIG_RTC_DRV_RS5C372=y which is included as one of the examples in the script.
 
 from @vale-max:  
@@ -121,4 +122,4 @@ https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=855203
 I circumvented this problem by adding the following udev rule as suggested in this forum post:  
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=855203  
   
-`KERNEL=="rtc0", RUN+="/sbin/hwclock --rtc=$root/$name --hctosys"`
+  KERNEL=="rtc0", RUN+="/sbin/hwclock --rtc=$root/$name --hctosys"
