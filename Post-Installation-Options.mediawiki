@@ -95,12 +95,12 @@ see:
 
 == Temperature Sensors ==
 For most newer devices the SoC has a built in temperature sensor whose values can be read with lmsensors:  
-
+  
    ~# sensors
      armada_thermal-virtual-0
      Adapter: Virtual device
      temp1: +50.1°C
-  
+
 For the TS-XEL and other older Terastations the temperature sensor is only accessible via the on-board microcontroller. see:  
 
 [https://github.com/1000001101000/Python_buffalo_libmicon]
