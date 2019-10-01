@@ -80,7 +80,7 @@ Buttons and drive detection are mapped the same way in the device trees. One way
 
 Install TriggerHappy:
 
-   apt-get install triggerhappy
+    apt-get install triggerhappy
   
 Events can be associated with buttons by running the following command and pushing buttons on the device.  
    thd --dump /dev/input/event*   
