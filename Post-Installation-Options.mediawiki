@@ -41,15 +41,15 @@ You can upgrade it to the latest version for the distro with:
     apt-get upgrade linux-image-armmp
 
 You will have to do this in the future when you want to update to the latest kernel.
-  
+ 
 note: updating the distro's kernel should be safe but installing the "backports" kernel requires additional steps. Since you are basically installing the kernel for a newer distro you also need the DTB files from that newer kernel (ie you need to put Buster's DTBS in /etc/flash-kernel/dtbs/ before trying to upgrade to the stretch-backports kernel).
-  
+ 
 If something goes wrong with upgrading/installing a new kernel you can always connect the drive(s) to another system (or load the installer environment via TFTP, etc) and restore the uImage.buffalo.bak and initrd.buffalo.bak from the last working kernel.
-  
+
 == Setup Samba ==
 If your looking to use your device as a Samba server you'll need to do a bit of setup to get it working. The following seems to be a pretty good guide:  
 https://www.bleepingcomputer.com/forums/t/598615/a-simple-beginners-guide-to-setting-up-a-samba-share/
-  
+
 One helpful hint is that samba includes the testparm utility which will validate your smb.conf and display any error/warnings encountered trying to parse it.
 
 
@@ -57,16 +57,16 @@ One helpful hint is that samba includes the testparm utility which will validate
 === GPIO Leds ===
 I've done my best to map all the LEDs which are controlled by the system's GPIO controller in the device tree so that they can be used directly (on some models some are controlled by a separate microcontroller or directly by the sata controller). The entries for the LEDs can be found under /sys/class/leds/. They can be toggled on and off by setting their "brightness":
 
-   `~# echo 1 > /sys/class/leds/led\:function\:white/brightness`  
-   `~# echo 0 > /sys/class/leds/led\:function\:white/brightness`  
+   ~# echo 1 > /sys/class/leds/led\:function\:white/brightness 
+   ~# echo 0 > /sys/class/leds/led\:function\:white/brightness  
 
 I've generally set the power led to "on" in the device trees and have left all other leds to "off". You can set the leds to use a trigger like disk activity or network activity to control it. To see a list of available triggers for the current kernel:  
   
-   `~# cat /sys/class/leds/led\:function\:white/trigger`
+   ~# cat /sys/class/leds/led\:function\:white/trigger
 
 To change it:   
    
-   `~# echo disk-activity > /sys/class/leds/led\:function\:white/trigger`  
+   ~# echo disk-activity > /sys/class/leds/led\:function\:white/trigger
 
 === Microcontroller Leds (all Terastations except TS1200D) ===
 This project included examples of how to set the LEDs via a python script.
