@@ -2,35 +2,35 @@ __TOC__
 
 == Setup your existing raid arrays for use on the new system ==
 1. If you had raid arrays defined at install time the installer should have installed mdadm, if not install it:  
-   `apt-get install mdadm`
+   apt-get install mdadm
 2. Use mdadm to scan for existing raid arrays (presumable the ones you set up while on stock firmware)  
-   `~# mdadm --detail --scan`  
-   `ARRAY /dev/md0 metadata=0.90 UUID=8de323cf:21f920b7:2776d444:be501e4f`  
-   `ARRAY /dev/md1 metadata=1.2 UUID=e82d03b7:a7afdb01:663e8e97:125fc7c9`  
-   `ARRAY /dev/md20 metadata=1.2 UUID=116997d2:e7f48544:24542b4e:8e4c2e18`  
+   ~# mdadm --detail --scan
+   ARRAY /dev/md0 metadata=0.90 UUID=8de323cf:21f920b7:2776d444:be501e4f  
+   ARRAY /dev/md1 metadata=1.2 UUID=e82d03b7:a7afdb01:663e8e97:125fc7c9  
+   ARRAY /dev/md20 metadata=1.2 UUID=116997d2:e7f48544:24542b4e:8e4c2e18
 3. Edit /etc/mdadm/mdadm.conf, make sure there is a line for each array listed by the command from the previous step.  
 4. If you had to make changes, generate a new initramfs and reboot.  
-   `update-initramfs -u`  
-   `reboot`  
+   update-initramfs -u
+   reboot
 5. You should now see all the arrays listed in /sys/block  
-   `ls /sys/block`  
+   ls /sys/block
 6. Presumably you'll already have used some of these arrays as your /boot,/ and swap during install and don't need to configure them further, if you have a data array/disk create a mountpoint for it similar to:  
-   `mkdir /mnt/array`  
+   mkdir /mnt/array
 7. If you are trying to setup an array created by the stock firmware it is probably formatted as xfs, install the xfs utilities to manage it.  
-   `apt-get install xfsprogs`  
+   apt-get install xfsprogs
 8. Try mounting your array manually using the device name listed in /sys/block and the mount point you created.  
-   `mount /dev/md20 /mnt/array`  
+   mount /dev/md20 /mnt/array
 9. Assuming this succeeded verify the filesystem of the array.  
-   `~# mount | grep /mnt/array`  
-   `/dev/md20 on /mnt/array type xfs (rw,relatime)`  
+   ~# mount | grep /mnt/array
+   /dev/md20 on /mnt/array type xfs (rw,relatime)
 10. Unmount the array  
-   `umount /dev/md20`  
+   umount /dev/md20
 11. Create an entry for the array in /etc/fstab using the info gathered above  
-    `/dev/md20	/mnt/array           xfs    defaults        0       2`  
+    /dev/md20	/mnt/array           xfs    defaults        0       2
 12. Verify your fstab entry works by mounting the array  
-    `mount /mnt/array`  
+    mount /mnt/array
 13. Generate a new initramfs that accounts for the new configuration  
-    `update-initramfs -u`  
+    update-initramfs -u
 
 **note: make certain any fstab entries you add are working properly before rebooting. If the system is unable to mount all the filesystems the default behavior is to stop the boot process. If this happens you'll need to remove the fstab entry (likely by connecting the drive to another system) to make the system bootable again. You can avoid this situation entirely by adding the "nofail" option so that system continues booting with out the filesystem or even the "noauto" option which requires you to manually mount it as needed. Personally, I just make sure to test my fstab entries whenever I make a change and manually fix the fstab if I get into trouble.
 
