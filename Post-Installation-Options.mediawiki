@@ -36,9 +36,10 @@ note: make certain any fstab entries you add are working properly before rebooti
 
 ==  Kernel Upgrades ==
 This version of the debian installer will download and install the latest version of all packages except the kernel.
-You can upgrade it to the latest version for the distro with:  
-   apt-get upgrade linux-image-armmp
-  
+You can upgrade it to the latest version for the distro with:
+
+    apt-get upgrade linux-image-armmp
+
 You will have to do this in the future when you want to update to the latest kernel.
 
 **note: updating the distro's kernel should be safe but installing the "backports" kernel requires additional steps. Since you are basically installing the kernel for a newer distro you also need the DTB files from that newer kernel (ie you need to put Buster's DTBS in /etc/flash-kernel/dtbs/ before trying to upgrade to the stretch-backports kernel).
