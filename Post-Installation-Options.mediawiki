@@ -78,10 +78,10 @@ see:
 === GPIO Buttons and Drive Detection ===
 Buttons and drive detection are mapped the same way in the device trees. One way to use them is using something called TriggerHappy.
 
-Install TriggerHappy:
+Install TriggerHappy:  
 
     apt-get install triggerhappy
-  
+
 Events can be associated with buttons by running the following command and pushing buttons on the device.  
    thd --dump /dev/input/event*   
 
