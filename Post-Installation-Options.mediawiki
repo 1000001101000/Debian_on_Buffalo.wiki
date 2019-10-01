@@ -41,9 +41,9 @@ You can upgrade it to the latest version for the distro with:
     apt-get upgrade linux-image-armmp
 
 You will have to do this in the future when you want to update to the latest kernel.
- 
+
 note: updating the distro's kernel should be safe but installing the "backports" kernel requires additional steps. Since you are basically installing the kernel for a newer distro you also need the DTB files from that newer kernel (ie you need to put Buster's DTBS in /etc/flash-kernel/dtbs/ before trying to upgrade to the stretch-backports kernel).
- 
+
 If something goes wrong with upgrading/installing a new kernel you can always connect the drive(s) to another system (or load the installer environment via TFTP, etc) and restore the uImage.buffalo.bak and initrd.buffalo.bak from the last working kernel.
 
 == Setup Samba ==
@@ -71,7 +71,7 @@ To change it:
 === Microcontroller Leds (all Terastations except TS1200D) ===
 This project included examples of how to set the LEDs via a python script.
 see:  
-[https://github.com/1000001101000/Python_buffalo_libmicon](https://github.com/1000001101000/Python_buffalo_libmicon)  
+[https://github.com/1000001101000/Python_buffalo_libmicon]
 
 == Buttons and Drive Detection ==
 
@@ -79,13 +79,13 @@ see:
 Buttons and drive detection are mapped the same way in the device trees. One way to use them is using something called TriggerHappy.
 
 Install TriggerHappy:  
-   `apt-get install triggerhappy`  
+   apt-get install triggerhappy
   
 Events can be associated with buttons by running the following command and pushing buttons on the device.  
-   `thd --dump /dev/input/event*`     
+   thd --dump /dev/input/event*   
 
 You can then setup thd to run certain scripts when a given button is pressed. see:  
-`http://manpages.ubuntu.com/manpages/bionic/man1/thd.1.html`  
+http://manpages.ubuntu.com/manpages/bionic/man1/thd.1.html
 
 === Microcontroller Buttons (all Terastations except TS1200D) ===
 This project included examples of how to detect button presses via a python script.
