@@ -3,7 +3,7 @@
 * This process does not make any changes to the device itself, the hardware, boot loader, etc are not changed in anyway.
 * The install can be performed without loosing the data on the device but it is recommended that you backup any data beginning. 
 * If something goes wrong during the install (such as a power outage or improper /boot configuration) the device can be left in an unbootable state which may require recovering via connecting the drive to a PC or using TFTP.
-* It is vital that /boot is set up properly, otherwise the device will not boot properly after the install. 
+* It is vital that /boot is set up properly, otherwise the device will not boot properly after the install. The easiest way to ensure /boot is set up correctly is to re-use the one created by the stock firmware.
 
 
 # Download Installer Files for the Device #
@@ -60,6 +60,8 @@ If you do not plan to re-use the partitions and raid arrays provided by the stoc
 * Must be either the first partition or a raid1 array made up of only first partitions
 * If the volume is a raid1 array it must use metadata version 0.90
 * Must be formatted as EXT3 or EXT2 (Use EXT3)
+* The Inode size for /boot must be set to 128 for Orion/MV78100 Devices (TS2PRO, Terastation III, Linkstation PRO (LS-GL) etc.
+ `mkfs.ext3 -I 128 /dev/sdx1`
 * Must be relatively small (1G is fine for most devices)
 
 Once the boot volume has been created, mount it and copy the boot files for the device to it. Examples will eventually be posted on a separate examples section.
