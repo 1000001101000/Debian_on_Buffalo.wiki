@@ -1,8 +1,15 @@
 ### Terastation III Devices (TS-XL, TS-RXL and TS-WXL) ###
 These Devices are based on the MV78100 SoC which is supported by the Linux kernel but is not enabled by the kernel provided by Debian. They rely on a custom kernel which is configured to enable MV78100 support and patched to allow the Terastation's PCI SATA and RTC to work properly. These kernel packages are hosted in the /PPA directory of this project, the installer images handle setting up APT include this repository automatically.
 
-### Orion/MV78100 Devices using PCI SATA ###
+### Orion/MV78100 Devices using PCI SATA: Terastation II/III (TS-HTGL, TS-RHGL, TS-XL and TS-RXL) ###
+There were large changes made to how PCI is handled in Linux 4.13 which seems to have broken PCI support for the older, non-device tree devices running on Orion/MV78100 SoCs. I'm looking into how to correct this, though I'm not much of a kernel developer. In the meantime I've packaged the last 4.12 kernel for use in the Debian Buster installer for these devices. 
 
+This doesn't actually affect the 2-bay TS-WXL which does not use PCI for anything. Currently the installer installs the the 4.12 kernel this device as well but it can be upgraded to the 4.19 kernel that is equivalent to Debian's Buster kernel with the following commands:  
+  
+   `dpkg --purge linux-image-tsxl`  
+   `apt-get install linux-image-tswxl`
+
+I may make this automatic at some point int the future.
 
 ### All Terastations (except the TS1200D) ###
 These devices use an on-board microcontroller to manage some of their hardware functions. Generally, the older the devices is the more that is controlled by the microcontroller. Some of the things controlled by the microcontroller include:
