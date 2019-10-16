@@ -9,7 +9,7 @@ These devices use an on-board microcontroller to manage some of their hardware f
 * Buzzer
 * Power management
 
-Part of the boot process for these devices includes the microcontroller waiting for a specific "boot_end" signal to indicate that the firmware booted successfully 
+Part of the boot process for these devices includes the microcontroller waiting for a specific "boot_end" signal to indicate that the firmware booted successfully, otherwise the device reboots after a certain period of time which ranges from about 10 minutes for the older devices to ~4 hours on the TS3000 devices. The installer Includes a script that runs at boot and sends this signal.
 
 Details of the protocol used to control the microcontroller can be found here:  
 [https://buffalonas.miraheze.org/wiki/Terastation_Microcontroller_Interface](https://buffalonas.miraheze.org/wiki/Terastation_Microcontroller_Interface) 
@@ -22,4 +22,4 @@ There's also a utility written in C that was used with the early Linkstations fo
 
 
 ### Rack-mounted Devices (TS-RXL, TS1400R, TS3400R) ###
-The fans on these devices are loud. 
+When the devices boot they set the fan to high speed which is extremely loud. I've added logic to the installer to lower them to medium during the installation (which is still pretty loud). The installer installs a "fan daemon" script which sets the fan speed via configurable temperature thrsholds. see [Post Installation Options](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Post-Installation-Options)  
