@@ -52,6 +52,26 @@ https://www.bleepingcomputer.com/forums/t/598615/a-simple-beginners-guide-to-set
 
 One helpful hint is that samba includes the testparm utility which will validate your smb.conf and display any error/warnings encountered trying to parse it.
 
+== Fans ==
+For most devices the fans are automatically set to "high" at boot. For many devices this is fine since it gives maximum cooling and isn't too loud, but for some devices/situations it is desirable to turn them down if the temperature is low enough. 
+
+=== GPIO Fans ===
+For most devices the fans are controlled via the gpio-fan driver. Their reported speed can be seen using lmsensors which is installed by the installer:  
+  
+  ~# sensors
+     ... 
+  
+     gpio_fan-isa-0000
+     Adapter: ISA adapter
+  fan1: 5000 RPM (min = 0 RPM, max = 5000 RPM)
+
+The fancontrol package can be used to automatically adjust the fan speeds:  
+  
+   apt-get install fancontrol
+     pwmconfig
+  ***follow the prompts to set the temperature/fan speed settings  
+
+=== Microcontroller Fans ===
 
 == Using LEDs ==
 === GPIO Leds ===
