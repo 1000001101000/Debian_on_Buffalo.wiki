@@ -75,6 +75,10 @@ The fancontrol package can be used to automatically adjust the fan speeds:
 For devices using the on-board microcontroller (mainly Terastations) the fan speed is controlled by the microcontroller. The installer sets up a "fan daemon" script on these devices that automatically adjusts the fan speed based on simple temperature thresholds. These thresholds can be adjusted by editing:  
     /etc/micon_fan.conf  
 
+After making changes, restart the daemon or restart the device:  
+   systemctl restart micon_fan_daemon  
+
+
 == Using LEDs ==
 === GPIO Leds ===
 I've done my best to map all the LEDs which are controlled by the system's GPIO controller in the device tree so that they can be used directly (on some models some are controlled by a separate microcontroller or directly by the sata controller). The entries for the LEDs can be found under /sys/class/leds/. They can be toggled on and off by setting their "brightness":
