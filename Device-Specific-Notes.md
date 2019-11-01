@@ -28,5 +28,5 @@ There's also a utility written in C that was used with the early Linkstations fo
 [https://github.com/1000001101000/micro-evtd](https://github.com/1000001101000/micro-evtd)
 
 
-### Rack-mounted Devices (TS-RXL, TS1400R, TS3400R) ###
+### Rack-mounted Devices (TS-RHTGL, TS-RXL, TS1400R and TS3400R) ###
 When the devices boot they set the fan to high speed which is extremely loud. I've added logic to the installer to lower them to medium during the installation (which is still pretty loud). The installer installs a "fan daemon" script which sets the fan speed via configurable temperature thresholds. see [Post Installation Options](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Post-Installation-Options)  
