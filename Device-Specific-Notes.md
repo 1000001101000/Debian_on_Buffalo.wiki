@@ -4,12 +4,7 @@ These Devices are based on the MV78100 SoC which is supported by the Linux kerne
 ### Orion/MV78100 Devices using PCI SATA: Terastation II/III (TS-HTGL, TS-RHGL, TS-XL and TS-RXL) ###
 There were large changes made to how PCI is handled in Linux 4.13 which seems to have broken PCI support for the older, non-device tree devices running on Orion/MV78100 SoCs. I'm looking into how to correct this, though I'm not much of a kernel developer. In the meantime I've packaged the last 4.12 kernel for use in the Debian Buster installer for these devices. 
 
-This doesn't actually affect the 2-bay TS-WXL which does not use PCI for anything. Currently the installer installs the the 4.12 kernel this device as well but it can be upgraded to the 4.19 kernel that is equivalent to Debian's Buster kernel with the following commands:  
-  
-   `dpkg --purge linux-image-tsxl`  
-   `apt-get install linux-image-tswxl`
-
-I may make this automatic at some point int the future.
+At the end of the install process the install will pick the appropriate kernel for the device, install it, and configure apt for updates.
 
 ### All Terastations (except the TS1200D) ###
 These devices use an on-board microcontroller to manage some of their hardware functions. Generally, the older the devices is the more that is controlled by the microcontroller. Some of the things controlled by the microcontroller include:
@@ -34,4 +29,4 @@ There's also a utility written in C that was used with the early Linkstations fo
 
 
 ### Rack-mounted Devices (TS-RXL, TS1400R, TS3400R) ###
-When the devices boot they set the fan to high speed which is extremely loud. I've added logic to the installer to lower them to medium during the installation (which is still pretty loud). The installer installs a "fan daemon" script which sets the fan speed via configurable temperature thrsholds. see [Post Installation Options](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Post-Installation-Options)  
+When the devices boot they set the fan to high speed which is extremely loud. I've added logic to the installer to lower them to medium during the installation (which is still pretty loud). The installer installs a "fan daemon" script which sets the fan speed via configurable temperature thresholds. see [Post Installation Options](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Post-Installation-Options)  
