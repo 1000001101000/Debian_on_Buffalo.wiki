@@ -38,3 +38,11 @@ When the devices boot they set the fan to high speed which is extremely loud. I'
 
 ### Linkstation LS400 Series , V-Series (LS-VL/WVL/QVL) and likely other Kirkwood devices (LS-WXL etc) ###
 These devices decide whether to power off or restart at shutdown based on the value of the wake-on-lan interrupt pin of the ethernet controller. In the stock firmware Buffalo used a special kernel driver to set the appropriate value when a shutdown is called. I've created a script which duplicates this behavior using a tool called [phytool](https://github.com/wkz/phytool) to set the appropriate values at shutdown/restart (see [Tools/phy_restart.sh](https://github.com/1000001101000/Debian_on_Buffalo/blob/master/Tools/phy_restart.sh)).
+
+### Linkstation LS200 Series ###
+As far as I can tell the device decides whether to shutdown/restart based on the position of the "on/off" stitch on the back. 
+
+### Terastation TS1400D/TS1400R ###
+I still haven't been able to figure out how to completely shutdown these devices. Issuing a shutdown command causes the device to restart. If you issue a "halt" command the device the operating system will stop but the device remains on. I presume that the microcontroller can control this somehow, in part because the power button can power it off and seems to be only accessible via the microcontroller  
+
+
