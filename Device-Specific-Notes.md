@@ -1,3 +1,6 @@
+I'm still struggling with a good way to organize this information...
+
+
 ### Terastation III Devices (TS-XL, TS-RXL and TS-WXL) ###
 These Devices are based on the MV78100 SoC which is supported by the Linux kernel but is not enabled by the kernel provided by Debian. They rely on a custom kernel which is configured to enable MV78100 support and patched to allow the Terastation's PCI SATA and RTC to work properly. These kernel packages are hosted in the /PPA directory of this project, the installer images handle setting up APT include this repository automatically.
 
