@@ -9,7 +9,7 @@ There were large changes made to how PCI is handled in Linux 4.13 which seems to
 
 At the end of the install process the install will pick the appropriate kernel for the device, install it, and configure apt for updates.
 
-### All Terastations (except the TS1200D) ###
+### All Terastations (except the TS1200D) and the Linkstation Pro (LS-GL) ###
 These devices use an on-board microcontroller to manage some of their hardware functions. Generally, the older the devices is the more that is controlled by the microcontroller. Some of the things controlled by the microcontroller include:
 * LEDs
 * Buttons
@@ -32,4 +32,9 @@ There's also a utility written in C that was used with the early Linkstations fo
 
 
 ### Rack-mounted Devices (TS-RHTGL, TS-RXL, TS1400R and TS3400R) ###
-When the devices boot they set the fan to high speed which is extremely loud. I've added logic to the installer to lower them to medium during the installation (which is still pretty loud). The installer installs a "fan daemon" script which sets the fan speed via configurable temperature thresholds. see [Post Installation Options](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Post-Installation-Options)  
+When the devices boot they set the fan to high speed which is extremely loud. I've added logic to the installer to lower them to medium during the installation (which is still pretty loud). The installer installs a "fan daemon" script which sets the fan speed via configurable temperature thresholds. see [Post Installation Options](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Post-Installation-Options) 
+
+## Shutdown/Restart behavior ##
+
+### Linkstation LS400 Series , V-Series (LS-VL/WVL/QVL) and likely other Kirkwood devices (LS-WXL etc) ###
+
