@@ -52,7 +52,9 @@ The steps are:
     `cd /boot`
 7. Copy the installer files from your PC using sftp or wget. You could also copy them to a network share on the device, then copy them to /boot from /mnt/disk.... or /mnt/array....
 
-I've posted the terminal output from running this method here: [Example:-Loading-installer-files-using-stock-firmware](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Example:-Loading-installer-files-using-stock-firmware)
+I've posted the terminal output from running this method here: 
+
+[Example:-Loading-installer-files-using-stock-firmware](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Example:-Loading-installer-files-using-stock-firmware)
 
 
 ## Option 2: Load files onto device manually ##
