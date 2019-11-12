@@ -1,0 +1,1 @@
+![](https://github.com/1000001101000/Debian_on_Buffalo/raw/master/.images/1-start_installer.png)
