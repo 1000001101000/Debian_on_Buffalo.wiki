@@ -29,22 +29,17 @@ The main advantages of this approach are:
 * Requires less knowledge of partitioning, formatting and software raid.
 
 
-Some disadvantages are:
-* Requires a PC running java for acp_commander.
-* ACP commander does not work for all models/firmware versions.
-
-
 The steps are:
-1. Obtain a copy of acp_commander_cli.jar either from the Tools directory or from nas-central.org (defunct)
+1. Obtain a copy of acp_commander.jar from [https://github.com/1000001101000/acp-commander](https://github.com/1000001101000/acp-commander)
 2. Use acp-commander to find the device's IP address if needed.
 
-   `java -jar acp_commander_cli.jar -f`
+   `java -jar acp_commander.jar -f`
 3. Use acp_commander to send the command "chmod -R 777 /boot"
 
-   `java -jar acp_commander_cli.jar -t <device ip address> -ip <device ip address> -c "chmod -R 777 /boot" -pw <your admin password>` 
+   `java -jar acp_commander.jar -t <device ip address> -ip <device ip address> -c "chmod -R 777 /boot" -pw <your admin password>` 
 4. Use acp_commander to send the command "busybox telnetd &"
 
-   `java -jar acp_commander_cli.jar -t 192.168.1.184 -ip 192.168.1.184 -c "busybox telnetd &" -pw password`
+   `java -jar acp_commander.jar -t 192.168.1.184 -ip 192.168.1.184 -c "busybox telnetd &" -pw password`
 5. Connect to the device via telnet, the username is "admin" and the password is your admin password for the device.
 
 6. Navigate to the /boot directory.
