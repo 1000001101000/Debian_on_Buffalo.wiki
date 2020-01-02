@@ -1,16 +1,15 @@
-` $ java -jar acp_commander_cli.jar -t 192.168.1.131 -ip 192.168.1.131 -pw password -c "/bin/busybox telnetd&"`  
-` $ java -jar acp_commander_cli.jar -t 192.168.1.131 -ip 192.168.1.131 -pw password -c "chmod -R 777 /boot"`  
+`$ java -jar acp_commander_cli.jar -t 192.168.1.131 -pw password -o`  
 `$ cd ..`  
 `$ cd Buster/installer_images/`  
 `$ python -m SimpleHTTPServer 8000 >/dev/null 2>&1 &`  
 `[1] 31817`  
 `$ telnet 192.168.1.131`  
 `Trying 192.168.1.131...`  
-`Connected to ls220de.`  
+`Connected to 192.168.1.131.`  
 `Escape character is '^]'.`  
 `  `  
 `BUFFALO INC. LinkStation series `  
-`LS220DED26 login: admin`  
+`LS220DED26 login: root`  
 ` `  
 `Password: `  
 `[admin@LS220DED26 ~]$ cd /boot`  
