@@ -34,18 +34,16 @@ The steps are:
 2. Use acp-commander to find the device's IP address if needed.
 
    `java -jar acp_commander.jar -f`
-3. Use acp_commander to send the command "chmod -R 777 /boot"
+3. Use acp_commander to enable a root shell over telnet
 
-   `java -jar acp_commander.jar -t <device ip address> -ip <device ip address> -c "chmod -R 777 /boot" -pw <your admin password>` 
-4. Use acp_commander to send the command "busybox telnetd &"
+   `java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -o` 
 
-   `java -jar acp_commander.jar -t 192.168.1.184 -ip 192.168.1.184 -c "busybox telnetd &" -pw password`
-5. Connect to the device via telnet, the username is "admin" and the password is your admin password for the device.
+4. Connect to the device via telnet, the username is "root" and the password is blank (just press enter).
 
-6. Navigate to the /boot directory.
+5. Navigate to the /boot directory.
 
     `cd /boot`
-7. Copy the installer files from your PC using sftp or wget. You could also copy them to a network share on the device, then copy them to /boot from /mnt/disk.... or /mnt/array....
+6. Copy the installer files from your PC using sftp or wget. You could also copy them to a network share on the device, then copy them to /boot from /mnt/disk.... or /mnt/array....
 
 I've posted the terminal output from running this method here:  
  
