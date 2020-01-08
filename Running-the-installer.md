@@ -14,8 +14,8 @@ The most important part of the installation is setting up the partitions. For th
 * located on the first partition of the disk(s)
 * either a regular partition or RAID1 array
 * formatted as ext3
-  
-  
+
+<br/><br/>
 YouTuber **Novaspirit Tech** created a video demonstrating the install process:
 [How to install Debian on Buffalo LinkStation](https://www.youtube.com/watch?v=dfMHlLmsSF8)
 
