@@ -16,7 +16,7 @@ The most important part of the installation is setting up the partitions. For th
 * formatted as ext3
 
 <br/><br/>
-YouTuber **Novaspirit Tech** created a video demonstrating the install process:
+YouTuber **Novaspirit Tech** created a video demonstrating the install process:  
 [How to install Debian on Buffalo LinkStation](https://www.youtube.com/watch?v=dfMHlLmsSF8)
 
 
