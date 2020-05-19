@@ -4,6 +4,7 @@
 * The install can be performed without loosing the data on the device but it is recommended that you backup any data before beginning. 
 * If something goes wrong during the install (such as a power outage or improper /boot configuration) the device can be left in an unbootable state which may require recovering via connecting the drive to a PC or using TFTP.
 * It is vital that /boot is set up properly, otherwise the device will not boot properly after the install. The easiest way to ensure /boot is set up correctly is to re-use the one created by the stock firmware.
+* Read the device specific notes page for information specific to certain devices.
 
 
 # Download Installer Files for the Device #
