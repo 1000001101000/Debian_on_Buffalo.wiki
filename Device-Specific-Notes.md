@@ -1,5 +1,11 @@
 I'm still struggling with a good way to organize this information...
 
+### Devices with 64MB Memory (LS-XL, LS-CHLv2 and LS-WTGL) ###
+The installer runs in a ram disk which requires ~20MB of memory and the install process itself requires another ~64MB of memory to run which results in devices with less that ~80MB of ram to need constant swap usage to operate the installer.
+
+I made some tweaks to the installer to allow it to start using swap earlier than normal to prevent it from crashing but this requires the use of a drive that already has a swap partition to function.
+
+This results in an installation process that works but takes an extremely long time (12 hours+). Despite the long installation process these devices run reasonably well once the install completes.
 
 ### Terastation III Devices (TS-XL, TS-RXL and TS-WXL) ###
 These Devices are based on the MV78100 SoC which is supported by the Linux kernel but is not enabled by the kernel provided by Debian. They rely on a custom kernel which is configured to enable MV78100 support and patched to allow the Terastation's PCI SATA and RTC to work properly. These kernel packages are hosted in the /PPA directory of this project, the installer images handle setting up APT include this repository automatically.
