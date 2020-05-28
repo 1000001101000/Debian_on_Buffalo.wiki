@@ -9,7 +9,7 @@ Connect to the device via ssh, the username is **installer** and the password is
 
 `$ ssh installer@192.168.1.22`  
 
-###Installation notes ###
+### Installation notes ###
 The most important part of the installation is setting up the partitions. For the device to boot it needs to have /boot set up as a separate filesystem that meets these requirements:
 * located on the first partition of the disk(s)
 * either a regular partition or RAID1 array
