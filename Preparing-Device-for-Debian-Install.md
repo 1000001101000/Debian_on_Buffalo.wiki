@@ -60,13 +60,14 @@ If you do not plan to re-use the partitions and raid arrays provided by the stoc
 * Must be formatted as EXT3 or EXT2 (Use EXT3)
 * The Inode size for /boot must be set to 128 for Orion/MV78100 Devices (TS2PRO, Terastation III, Linkstation PRO (LS-GL) etc.
  `mkfs.ext3 -I 128 /dev/sdx1`
-* Must be relatively small (1G is fine for most devices)
+* Must be relatively small (1G is fine for most devices, the LS-GL and LS-WTGL work with 768MB)
 
 Once the boot volume has been created, mount it and copy the boot files for the device to it. Examples will eventually be posted on a separate examples section.
-
    
 Once the installer files are in place, reboot your device to start the installer.
 
+## Option 3: Boot into the installer via TFTP ##
+Most if not all of these devices are configured to boot over TFTP 
 You can also load the boot files via TFTP. The procedure for getting these devices to boot via TFTP varies a bit from device to device. I've linked to a decent article over at https://buffalonas.miraheze.org/wiki/Restoring_Stock_Firmware_via_TFTP
 
  
