@@ -3,7 +3,9 @@ __TOC__
 == Description ==
 
 == Prerequisites ==
-
+  apt-get install qemu-user-static debootstrap qemu-system-arm
+  git clone --depth 1 https://github.com/1000001101000/Debian_on_Buffalo
+  cd Debian_on_Buffalo/Tools/debootstrap
 == Prepare the script ==
 target="/mnt/target"
 
