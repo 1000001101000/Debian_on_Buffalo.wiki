@@ -5,5 +5,35 @@ __TOC__
 == Prerequisites ==
 
 == Prepare the script ==
+target="/mnt/target"
+
+target_hostname="lschlv2"
+
+machine="Buffalo Linkstation LS-CHLv2"
+
+arch="armel"
+
+target_rootpw="changeme"
+
+target_user="debian"
+
+target_userpw="changeme"
+
+distro="buster" 
+
+boot_size="512"
+
+swap_size="1024"
+
+root_size="2048"
+
+use_raid="N"
 
 == Post install steps ==
+change passwords
+
+set locale
+
+adjust partitions
+
+extend raid to additional disks
