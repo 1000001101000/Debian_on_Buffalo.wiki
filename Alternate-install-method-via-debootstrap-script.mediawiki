@@ -36,6 +36,16 @@ change passwords
 
 set locale
 
+  apt-get install locales
+  dpkg-reconfigure locales
+
+convert to gpt
+  gdisk /dev/sda
+  r
+  g
+  w
+  y
+  
 adjust partitions
 
 extend raid to additional disks
