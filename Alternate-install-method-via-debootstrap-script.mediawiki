@@ -107,3 +107,11 @@ raid_disks for /dev/md91 set to 2
 mdadm: hot added /dev/sdb3
 raid_disks for /dev/md92 set to 2
 </nowiki></pre>
+
+<pre><nowiki>
+
+~# mdadm --detail /dev/md9[012] | grep State\ :
+             State : clean 
+             State : clean 
+             State : clean
+</nowiki></pre>
