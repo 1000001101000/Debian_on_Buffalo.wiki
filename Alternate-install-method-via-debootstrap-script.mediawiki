@@ -22,15 +22,21 @@ root_size="2048"
 use_raid="N"
 </nowiki></pre>
 
+list of device strings? table?
+
 == Post install steps ==
-change passwords
+=== change passwords ===
+
 
 === set locale ===
 
   apt-get install locales
   dpkg-reconfigure locales
 
+
+
 === convert to gpt ===
+what about hybrid gpt for orion devs?
 <pre><nowiki>
 
 ~# gdisk /dev/sda
@@ -115,3 +121,5 @@ raid_disks for /dev/md92 set to 2
              State : clean 
              State : clean
 </nowiki></pre>
+
+create new data array?
