@@ -65,6 +65,7 @@ OK; writing new GUID partition table (GPT) to /dev/sda.
 
 ==== copy partitions to additional disks ====
 <pre><nowiki>
+
 ~# gdisk /dev/sda
 GPT fdisk (gdisk) version 1.0.3
 
