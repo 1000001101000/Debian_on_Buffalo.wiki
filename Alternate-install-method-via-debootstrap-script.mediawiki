@@ -60,10 +60,33 @@ Do you want to proceed? (Y/N): y
 OK; writing new GUID partition table (GPT) to /dev/sda.
 </nowiki></pre>
 
-something  
-  
-adjust partitions
 
 === extend raid to additional disks ===
 
 ==== copy partitions to additional disks ====
+<pre><nowiki>
+~# gdisk /dev/sda
+GPT fdisk (gdisk) version 1.0.3
+
+Partition table scan:
+  MBR: protective
+  BSD: not present
+  APM: not present
+  GPT: present
+
+Found valid GPT with protective MBR; using GPT.
+
+Command (? for help): x
+
+Expert command (? for help): u
+Type device filename, or press <Enter> to exit: /dev/sdb
+
+Final checks complete. About to write GPT data. THIS WILL OVERWRITE EXISTING
+PARTITIONS!!
+
+Do you want to proceed? (Y/N): y
+OK; writing new GUID partition table (GPT) to /dev/sdb.
+The operation has completed successfully.
+
+Expert command (? for help): q
+</nowiki></pre>
