@@ -42,7 +42,7 @@ change passwords
 === convert to gpt ===
 <pre><nowiki>
 
-# gdisk /dev/sda
+~# gdisk /dev/sda
 GPT fdisk (gdisk) version 1.0.3
 
 Partition table scan:
@@ -60,13 +60,13 @@ to GPT format!
 ***************************************************************
 
 
-Command (? for help): r
+Command (? for help): w
 
-Recovery/transformation command (? for help): g
+Final checks complete. About to write GPT data. THIS WILL OVERWRITE EXISTING
+PARTITIONS!!
 
-MBR command (? for help): w
-
-Converted 3 partitions. Finalize and exit? (Y/N): y
+Do you want to proceed? (Y/N): y
+OK; writing new GUID partition table (GPT) to /dev/sda.
 </nowiki></pre>
 
 something  
