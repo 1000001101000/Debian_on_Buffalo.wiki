@@ -47,6 +47,33 @@ change passwords
   w
   y
 
+<pre><nowiki>gdisk /dev/sda
+  GPT fdisk (gdisk) version 1.0.3
+
+Partition table scan:
+  MBR: MBR only
+  BSD: not present
+  APM: not present
+  GPT: not present
+
+
+***************************************************************
+Found invalid GPT and valid MBR; converting MBR to GPT format
+in memory. THIS OPERATION IS POTENTIALLY DESTRUCTIVE! Exit by
+typing 'q' if you don't want to convert your MBR partitions
+to GPT format!
+***************************************************************
+
+
+Command (? for help): r
+
+Recovery/transformation command (? for help): g
+
+MBR command (? for help): w
+
+Converted 3 partitions. Finalize and exit? (Y/N): y
+</nowiki></pre>
+
 something  
   
 adjust partitions
