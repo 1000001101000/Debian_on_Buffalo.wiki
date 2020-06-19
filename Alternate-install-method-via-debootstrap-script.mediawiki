@@ -91,3 +91,19 @@ The operation has completed successfully.
 
 Expert command (? for help): q
 </nowiki></pre>
+
+==== Extend RAID arrays to additional disks ====
+<pre><nowiki>
+
+~# mdadm /dev/md90 --grow --raid-devices=2 --add /dev/sdb1
+mdadm: hot added /dev/sdb1
+raid_disks for /dev/md90 set to 2
+
+~# mdadm /dev/md91 --grow --raid-devices=2 --add /dev/sdb2
+mdadm: hot added /dev/sdb2
+raid_disks for /dev/md91 set to 2
+
+~# mdadm /dev/md92 --grow --raid-devices=2 --add /dev/sdb3
+mdadm: hot added /dev/sdb3
+raid_disks for /dev/md92 set to 2
+</nowiki></pre>
