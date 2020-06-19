@@ -34,12 +34,12 @@ use_raid="N"
 == Post install steps ==
 change passwords
 
-set locale
+=== set locale ===
 
   apt-get install locales
   dpkg-reconfigure locales
 
-convert to gpt
+=== convert to gpt ===
 
   gdisk /dev/sda
   r
@@ -51,4 +51,6 @@ something
   
 adjust partitions
 
-extend raid to additional disks
+=== extend raid to additional disks ===
+
+==== copy partitions to additional disks ====
