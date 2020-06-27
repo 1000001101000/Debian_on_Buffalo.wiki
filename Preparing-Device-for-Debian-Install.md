@@ -32,22 +32,21 @@ The main advantages of this approach are:
 
 The steps are:
 1. Obtain a copy of acp_commander.jar from [https://github.com/1000001101000/acp-commander](https://github.com/1000001101000/acp-commander)
-2. Use acp-commander to find the device's IP address if needed.
+2. copy the installer files and acp_commander.jar to the same directory.
+3. Use acp-commander to find the device's IP address if needed.
 
    `java -jar acp_commander.jar -f`
-3. Use acp_commander to enable a root shell over telnet
+4. Use acp_commander to transfer the boot files to the device:
 
-   `java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -o` 
+```
+java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -xfer initrd.buffalo -xferto /boot/
+java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -xfer uImage.buffalo -xferto /boot/
+```
 
-4. Connect to the device via telnet, the username is "root" and the password is blank (just press enter).
+5. Use acp_commander.jar to reboot the device
+`java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -c reboot`
 
-5. Navigate to the /boot directory.
-
-    `cd /boot`
-6. Copy the installer files from your PC using sftp or wget. You could also copy them to a network share on the device, then copy them to /boot from /mnt/disk.... or /mnt/array....
-
-I've posted the terminal output from running this method here:  
- 
+The file transfer function of acp_commander hasn't been testing with all models yet, if it doesn't work you can try using python's http server to serve the files to the device following this example:
 [Example:-Loading-installer-files-using-stock-firmware](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Example:-Loading-installer-files-using-stock-firmware)
 
 
