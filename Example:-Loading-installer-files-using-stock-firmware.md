@@ -1,4 +1,4 @@
-`$ java -jar acp_commander_cli.jar -t 192.168.1.131 -pw password -o`  
+`$ java -jar acp_commander_cli.jar -t 192.168.1.131 -pw mypassword -o`  
 `$ cd ..`  
 `$ cd Buster/installer_images/`  
 `$ python -m SimpleHTTPServer 8000 >/dev/null 2>&1 &`  
@@ -43,7 +43,7 @@
 `[admin@LS220DED26 boot]$ exit`  
 `logout`  
 `Connection closed by foreign host.`  
-`$ java -jar acp_commander_cli.jar -t 192.168.1.131 -ip 192.168.1.131 -pw password -c "reboot"`  
+`$ java -jar acp_commander_cli.jar -t 192.168.1.131 -pw mypassword -c "reboot"`  
 `$ ssh installer@192.168.1.131`  
 `The authenticity of host '192.168.1.131 (192.168.1.131)' can't be established.`  
 `RSA key fingerprint is SHA256:f58ol5GJgIp+D8cPGkgqW8ZVpoq0cgnKOyHpfbMOE+M.`  
