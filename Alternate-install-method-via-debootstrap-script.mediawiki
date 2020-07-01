@@ -22,7 +22,73 @@ root_size="2048"
 use_raid="N"
 </nowiki></pre>
 
-list of device strings? table?
+{| class="wikitable"
+|+Machine Values
+|-
+|Buffalo Linkstation LS210D
+|-
+|Buffalo Linkstation LS220D
+|-
+|Buffalo Linkstation LS410D
+|-
+|Buffalo Linkstation LS420D
+|-
+|Buffalo Linkstation LS421D
+|-
+|Buffalo Linkstation LS441D
+|-
+|Buffalo Terastation TS1200D
+|-
+|Buffalo Terastation TS1400D
+|-
+|Buffalo Terastation TS1400R
+|-
+|Buffalo Terastation TS3200D
+|-
+|Buffalo Terastation TS3400D
+|-
+|Buffalo Terastation TS3400R
+|-
+|Buffalo Terastation III
+|-
+|Buffalo Nas WXL
+|-
+|Buffalo Terastation TS-XEL
+|-
+|Buffalo Terastation Pro II/Live
+|-
+|Buffalo Linkstation LS-XL
+|-
+|Buffalo Linkstation LiveV3 (LS-CHL)
+|-
+|Buffalo Linkstation LS-CHLv2
+|-
+|Buffalo Linkstation LS-QVL
+|-
+|Buffalo Linkstation LS-VL
+|-
+|Buffalo Linkstation LS-WSXL
+|-
+|Buffalo Linkstation LS-WTGL
+|-
+|Buffalo Linkstation LS-WVL
+|-
+|Buffalo Linkstation LS-WVL/VL
+|-
+|Buffalo Linkstation LS-WXL
+|-
+|Buffalo Linkstation LS-WXL/WSXL
+|-
+|Buffalo Linkstation LS-XHL
+|-
+|Buffalo Linkstation Mini
+|-
+|Buffalo Linkstation Mini (LS-WSGL)
+|-
+|Buffalo Linkstation Pro/Live
+|-
+|Buffalo/Revogear Kurobox Pro
+|}
 
 == Post install steps ==
 === change passwords ===
