@@ -127,7 +127,10 @@ use_raid="N"
 
 
 === convert to gpt ===
-If you plan to use drives larger than 2TB you'll need to convert your partition table to GPT. Most devices will happily boot from either MBR or GPT partitions without issue. The oldest supported devices (LS-GL, LS-WTGL, TS2PRO, etc) will only boot from MBR or Hybrid partition tables. Fortunately gdisk makes converting to both types fairly simple. See below for how to convert to both types:
+If you plan to use drives larger than 2TB you'll need to convert your partition table to GPT. Most devices will happily boot from either MBR or GPT partitions without issue. The oldest supported devices (LS-GL, LS-WTGL, TS2PRO, etc) will only boot from MBR or Hybrid partition tables. Fortunately gdisk makes converting to both types fairly simple. See below for how to convert to both types.
+
+For a detailed explanation of why this is needed and how it works see:
+https://www.rodsbooks.com/gdisk/hybrid.html
 
 ==== Standard GPT ==== 
 <pre><nowiki>
