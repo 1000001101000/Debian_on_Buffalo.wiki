@@ -23,65 +23,95 @@ use_raid="N"
 </nowiki></pre>
 
 {| class="wikitable"
-|+Machine Values
+!Machine Values
+!Architecture
 |-
 |Buffalo Linkstation LS210D
+|armhf
 |-
 |Buffalo Linkstation LS220D
+|armhf
 |-
 |Buffalo Linkstation LS410D
+|armhf
 |-
 |Buffalo Linkstation LS420D
+|armhf
 |-
 |Buffalo Linkstation LS421D
+|armhf
 |-
 |Buffalo Linkstation LS441D
+|armhf
 |-
 |Buffalo Terastation TS1200D
+|armhf
 |-
 |Buffalo Terastation TS1400D
+|armhf
 |-
 |Buffalo Terastation TS1400R
+|armhf
 |-
 |Buffalo Terastation TS3200D
+|armhf
 |-
 |Buffalo Terastation TS3400D
+|armhf
 |-
 |Buffalo Terastation TS3400R
+|armhf
 |-
 |Buffalo Nas WXL
+|armel
 |-
 |Buffalo Terastation TS-XEL
+|armel
 |-
 |Buffalo Terastation Pro II/Live
+|armel
 |-
 |Buffalo Linkstation LS-XL
+|armel
 |-
 |Buffalo Linkstation LiveV3 (LS-CHL)
+|armel
 |-
 |Buffalo Linkstation LS-CHLv2
+|armel
 |-
 |Buffalo Linkstation LS-QVL
+|armel
 |-
 |Buffalo Linkstation LS-VL
+|armel
 |-
 |Buffalo Linkstation LS-WSXL
+|armel
 |-
 |Buffalo Linkstation LS-WTGL
+|armel
 |-
 |Buffalo Linkstation LS-WVL
+|armel
 |-
 |Buffalo Linkstation LS-WXL
+|armel
 |-
 |Buffalo Linkstation LS-XHL
+|armel
 |-
 |Buffalo Linkstation Mini
+|armel
 |-
 |Buffalo Linkstation Mini (LS-WSGL)
+|armel
 |-
 |Buffalo Linkstation Pro/Live
+|armel
 |-
 |Buffalo/Revogear Kurobox Pro
+|armel
 |}
  *** Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
 
