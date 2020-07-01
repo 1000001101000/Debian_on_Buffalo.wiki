@@ -49,8 +49,6 @@ use_raid="N"
 |-
 |Buffalo Terastation TS3400R
 |-
-|Buffalo Terastation III
-|-
 |Buffalo Nas WXL
 |-
 |Buffalo Terastation TS-XEL
@@ -73,11 +71,7 @@ use_raid="N"
 |-
 |Buffalo Linkstation LS-WVL
 |-
-|Buffalo Linkstation LS-WVL/VL
-|-
 |Buffalo Linkstation LS-WXL
-|-
-|Buffalo Linkstation LS-WXL/WSXL
 |-
 |Buffalo Linkstation LS-XHL
 |-
@@ -89,6 +83,7 @@ use_raid="N"
 |-
 |Buffalo/Revogear Kurobox Pro
 |}
+ *** Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
 
 == Post install steps ==
 === change passwords ===
