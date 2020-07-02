@@ -8,7 +8,7 @@ Instead of booting the device into the Debian Installer, this method generates a
 <li>working with a disk image makes it easier to start over if something goes wrong with your install</li>
 <li>Allows older devices to use disks larger than 2TB (LS-GL, Terastation II and likely other older devices)</li>
 </ul>
- 
+
 == Prerequisites ==
 This method is based around debootstrap which is a Debian tool, it has been tested in Debian 9 and Debian 10. It should work from a Debian live environment or VM and may work from other Debian based distros like Ubuntu. It also depends on having access to most of the repository rather than just the installer files. 
 
