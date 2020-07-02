@@ -1,11 +1,23 @@
 __TOC__
 
 == Description ==
-
+Instead of booting the device into the Debian Installer, this method generates a Debian disk image which can then be written to a hard disk. This approach has a few advantages:
+<ul>
+<li>It is faster than running the installer on the device in most instances</li>
+<li>It works for devices with too little memory to run the installer successfully (LS-XL,LS-CHLv2,LS-WTGL)</li>
+<li>working with a disk image makes it easier to start over if something goes wrong with your install</li>
+<li>Allows older devices to use disks larger than 2TB (LS-GL, Terastation II and likely other older devices)</li>
+</ul>
+ 
 == Prerequisites ==
+This method is based around debootstrap which is a Debian tool, it has been tested in Debian 9 and Debian 10. It should work from a Debian live environment or VM and may work from other Debian based distros like Ubuntu. It also depends on having access to most of the repository rather than just the installer files. 
+
+To prepare run the following:
+
   apt-get install qemu-user-static debootstrap qemu-system-arm
   git clone --depth 1 https://github.com/1000001101000/Debian_on_Buffalo
   cd Debian_on_Buffalo/Tools/debootstrap
+
 == Prepare the script ==
 <pre><nowiki>
 target="/mnt/target"
