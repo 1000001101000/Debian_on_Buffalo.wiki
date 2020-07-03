@@ -27,7 +27,12 @@ Before Running the script you need to adjust some of the variables at the beginn
 <b>arch</b> This is the Debian architecture that the image will use. This must match the architecture of the target machine. See the table below for the proper value for your device.<br>
 <b>distro</b> The version of Debian being installed. Currently Stretch (Debian 9) and Buster (Debian 10) are supported and have been tested.<br>
 <b>target_rootpw</b> The password for the root user on the resulting system. Note that root logins over SSH will be disabled by default.<br>
-<b>target_user</b></br>
+<b>target_user</b> username for the default user created by the install process.<br>
+<b>target_userpw</b> password for the default user.<br>
+<b>boot_size<b> size in Megabytes of the boot volume. The oldest devices need this to be less than 1GB. The default of 512M is usually more than enough.
+<b>swap_size</b> size of the swap volume. How much swap you need depends on what applications you plan to run. The default of 1GB is usually enough for most use cases.
+<b>root_size</b> The size of the root filesystem. How much you need depends on your use case but 2GB is about the smallest this can be without running into space issues, 5GB is usually more than enough unless you don't plan to create a separate data partition. 
+<b>use_raid</b> 
  
 <pre><nowiki>
 target="/mnt/target"
