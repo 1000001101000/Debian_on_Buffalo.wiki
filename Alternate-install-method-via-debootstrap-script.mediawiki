@@ -24,10 +24,11 @@ Before Running the script you need to adjust some of the variables at the beginn
 <b>target</b> This is where the system will temporarily mount the image while it is being built. The default should be fine unless you already use that directory for something else. <br>
 <b>target_hostname</b> The hostname the resulting system will have, you can set this to whatever you want.<br>
 <b>machine<b/> This is model device the image is for and controls some device specific elements. See the table below for the list of supported options.<br>
-<b>arch</b> This is the Debian architecture that the image will use. This must match the architecture of the target machine. See the table below for the proper value for your device.
-<b>distro</b> The version of Debian being installed. Currently Stretch (Debian 9) and Buster (Debian 10) are supported and have been tested.
-<b>target_rootpw</b> The password for the root user on the resulting system. Note that root logins over SSH will be disabled by default.
-<b>target_user</b> 
+<b>arch</b> This is the Debian architecture that the image will use. This must match the architecture of the target machine. See the table below for the proper value for your device.<br>
+<b>distro</b> The version of Debian being installed. Currently Stretch (Debian 9) and Buster (Debian 10) are supported and have been tested.<br>
+<b>target_rootpw</b> The password for the root user on the resulting system. Note that root logins over SSH will be disabled by default.<br>
+<b>target_user</b></br>
+ 
 <pre><nowiki>
 target="/mnt/target"
 target_hostname="lschlv2"
