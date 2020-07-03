@@ -10,7 +10,7 @@ Instead of booting the device into the Debian Installer, this method generates a
 </ul>
 
 == Prerequisites ==
-This method is based around debootstrap which is a Debian tool, it has been tested in Debian 9 and Debian 10. It should work from a Debian live environment or VM and may work from other Debian based distros like Ubuntu. It also depends on having access to most of the repository rather than just the installer files. 
+This method is based around debootstrap which is a Debian tool, it has been tested in Debian 9 and Debian 10. It should work from a Debian live environment or VM and may work from other Debian based distros like Ubuntu. It also depends on having access to most of this repository rather than just the installer files so you'll want to start by cloning the repo. 
 
 To prepare run the following:
 
@@ -19,6 +19,15 @@ To prepare run the following:
   cd Debian_on_Buffalo/Tools/debootstrap
 
 == Prepare the script ==
+Before Running the script you need to adjust some of the variables at the beginning to match your device and desired setup.
+
+<b>target</b> This is where the system will temporarily mount the image while it is being built. The default should be fine unless you already use that directory for something else.
+<b>target_hostname</b> The hostname the resulting system will have, you can set this to whatever you want.
+<b>machine<b/> This is model device the image is for and controls some device specific elements. See the table below for the list of supported options.
+<b>arch</b> This is the Debian architecture that the image will use. This must match the architecture of the target machine. See the table below for the proper value for your device.
+<b>distro</b> The version of Debian being installed. Currently Stretch (Debian 9) and Buster (Debian 10) are supported and have been tested.
+<b>target_rootpw</b> The password for the root user on the resulting system. Note that root logins over SSH will be disabled by default.
+<b>target_user</b> 
 <pre><nowiki>
 target="/mnt/target"
 target_hostname="lschlv2"
