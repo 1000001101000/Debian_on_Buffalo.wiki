@@ -125,7 +125,7 @@ Before Running the script you need to adjust some of the variables at the beginn
 |Buffalo/Revogear Kurobox Pro
 |armel
 |}
-*** Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
+Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
 
 == Create the image and write it to a disk ==
 
