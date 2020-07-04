@@ -32,22 +32,8 @@ Before Running the script you need to adjust some of the variables at the beginn
 <b>boot_size</b> size in Megabytes of the boot volume. The oldest devices need this to be less than 1GB. The default of 512M is usually more than enough. <br>
 <b>swap_size</b> size of the swap volume. How much swap you need depends on what applications you plan to run. The default of 1GB is usually enough for most use cases. <br>
 <b>root_size</b> The size of the root filesystem. How much you need depends on your use case but 2GB is about the smallest this can be without running into space issues, 5GB is usually more than enough unless you don't plan to create a separate data partition. <br>
-<b>use_raid</b> 
+<b>use_raid</b>  Creates RAID1 arrays for boot,swap and rootfs instead of plain partitions. Use this if you intend to use multiple disks in your device. See instructions below for how to add additional disks to the resulting system. <br>
  
-<pre><nowiki>
-target="/mnt/target"
-target_hostname="lschlv2"
-machine="Buffalo Linkstation LS-CHLv2"
-arch="armel"
-target_rootpw="changeme"
-target_user="debian"
-target_userpw="changeme"
-distro="buster" 
-boot_size="512"
-swap_size="1024"
-root_size="2048"
-use_raid="N"
-</nowiki></pre>
 
 {| class="wikitable"
 !Machine Values
