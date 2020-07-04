@@ -19,7 +19,7 @@ To prepare run the following:
   cd Debian_on_Buffalo/Tools/debootstrap
 
 == Prepare the script ==
-Before Running the script you need to adjust some of the variables at the beginning to match your device and desired setup.
+The script is named <b>generate_disk_image.sh</b> before Running the script you need to adjust some of the variables at the beginning to match your device and desired setup.
 
 <b>target</b> This is where the system will temporarily mount the image while it is being built. The default should be fine unless you already use that directory for something else. <br>
 <b>target_hostname</b> The hostname the resulting system will have, you can set this to whatever you want.<br>
@@ -128,6 +128,12 @@ Before Running the script you need to adjust some of the variables at the beginn
 Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
 
 == Create the image and write it to a disk ==
+Once all the variables have been set you can run the script:
+  ./generate_disk_image.sh
+
+Although it is usually faster than running natively on the device, the second stage runs under qemu and takes several minutes.
+
+Once the script finishes you will have a disk image file named <b>debian_$distro_$arch.img</b>
 
 == Post install steps ==
 This process skips a few steps covered by the full Debian installer, here on some notes on steps you can take to complete the installation.
