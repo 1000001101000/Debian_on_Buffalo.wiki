@@ -33,7 +33,6 @@ Before Running the script you need to adjust some of the variables at the beginn
 <b>swap_size</b> size of the swap volume. How much swap you need depends on what applications you plan to run. The default of 1GB is usually enough for most use cases. <br>
 <b>root_size</b> The size of the root filesystem. How much you need depends on your use case but 2GB is about the smallest this can be without running into space issues, 5GB is usually more than enough unless you don't plan to create a separate data partition. <br>
 <b>use_raid</b>  Creates RAID1 arrays for boot,swap and rootfs instead of plain partitions. Use this if you intend to use multiple disks in your device. See instructions below for how to add additional disks to the resulting system. <br>
- 
 
 {| class="wikitable"
 !Machine Values
@@ -126,11 +125,12 @@ Before Running the script you need to adjust some of the variables at the beginn
 |Buffalo/Revogear Kurobox Pro
 |armel
 |}
- *** Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
+*** Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
+
+== Create the image and write it to a disk ==
 
 == Post install steps ==
-=== change passwords ===
-
+This process skips a few steps covered by the full Debian installer, here on some notes on steps you can take to complete the installation.
 
 === set locale ===
 
