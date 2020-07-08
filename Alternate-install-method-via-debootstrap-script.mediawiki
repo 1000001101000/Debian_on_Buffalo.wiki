@@ -92,6 +92,9 @@ The script is named <b>generate_disk_image.sh</b> before Running the script you 
 |Buffalo Linkstation LS-CHLv2
 |armel
 |-
+|Buffalo Linkstation LS-QL
+|armel
+|-
 |Buffalo Linkstation LS-QVL
 |armel
 |-
