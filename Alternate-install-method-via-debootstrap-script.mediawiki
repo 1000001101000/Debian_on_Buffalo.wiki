@@ -138,6 +138,14 @@ Although it is usually faster than running natively on the device, the second st
 
 Once the script finishes you will have a disk image file named <b>debian_$distro_$arch.img</b>
 
+Once you have your disk image you can write it to your disk by connecting it to your PC via SATA or SATA to USB adapter and using dd or pv:
+
+  dd if=debian_buster_armel.img of=/dev/sdx bs=4k
+or
+  pv > debian_buster_armel.img of=/dev/sdx
+
+It's important the you choose the correct disk, you can determine which is which by running <b>lsblk</b> 
+
 == Post install steps ==
 This process skips a few steps covered by the full Debian installer, here on some notes on steps you can take to complete the installation.
 
