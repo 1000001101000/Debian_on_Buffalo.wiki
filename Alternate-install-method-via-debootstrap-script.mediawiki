@@ -150,6 +150,7 @@ It's important the you choose the correct disk, you can determine which is which
 This process skips a few steps covered by the full Debian installer, here on some notes on steps you can take to complete the installation.
 
 === set locale ===
+To change the language/localization settings:
 
   apt-get install locales
   dpkg-reconfigure locales
