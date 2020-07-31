@@ -127,8 +127,10 @@ The script is named <b>generate_disk_image.sh</b> before Running the script you 
 |-
 |Buffalo/Revogear Kurobox Pro
 |armel
+|-
 |Buffalo Linkstation LS510D
 |armhf
+|-
 |Buffalo Linkstation LS520D
 |armhf
 |}
