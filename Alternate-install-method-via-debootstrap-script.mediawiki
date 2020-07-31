@@ -135,6 +135,7 @@ The script is named <b>generate_disk_image.sh</b> before Running the script you 
 |armhf
 |}
 Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
+
 Note: The LS500 entries are for creating an image which can run from within the stock firmware via chroot
 
 == Create the image and write it to a disk ==
