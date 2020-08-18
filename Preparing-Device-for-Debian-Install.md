@@ -44,6 +44,7 @@ java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -xf
 ```
 
 5. Use acp_commander.jar to reboot the device
+
 `java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -c reboot`
 
 The file transfer function of acp_commander hasn't been testing with all models yet, if it doesn't work you can try using python's http server to serve the files to the device following this example:
