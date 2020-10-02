@@ -4,7 +4,7 @@
 * The install can be performed without losing the data on the device but it is recommended that you backup any data before beginning.
 * It is vital that /boot is set up properly, otherwise the device will not boot properly after the install. The easiest way to ensure /boot is set up correctly is to re-use the one created by the stock firmware.
 * Read the device specific notes page for information specific to certain devices.
-
+* If something goes wrong during the install (such as a power outage or improper /boot configuration) the device can be left in an unbootable state which may require recovering via connecting the drive to a PC or using TFTP.
 
 # Download Installer Files for the Device #
 The installer files are organized by Debian version and architecture. My goal is to provide support for the current Stable and Oldstable releases where possible. The files from older versions may still be available but won't be updated/supported. 
@@ -71,6 +71,3 @@ Once the installer files are in place, reboot your device to start the installer
 ## Option 3: Boot into the installer via TFTP ##
 Most if not all of these devices are configured to boot over TFTP 
 You can also load the boot files via TFTP. The procedure for getting these devices to boot via TFTP varies a bit from device to device. I've linked to a decent article over at https://buffalonas.miraheze.org/wiki/Restoring_Stock_Firmware_via_TFTP
-
-
-* If something goes wrong during the install (such as a power outage or improper /boot configuration) the device can be left in an unbootable state which may require recovering via connecting the drive to a PC or using TFTP.
