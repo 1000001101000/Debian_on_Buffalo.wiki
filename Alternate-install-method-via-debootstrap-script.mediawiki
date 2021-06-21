@@ -133,6 +133,12 @@ The script is named <b>generate_disk_image.sh</b> before Running the script you 
 |-
 |Buffalo Linkstation LS520D
 |armhf
+|-
+|Buffalo Linkstation LS710D
+|arm64
+|-
+|Buffalo Linkstation LS720D
+|arm64
 |}
 Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
 
