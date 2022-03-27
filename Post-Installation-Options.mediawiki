@@ -158,5 +158,5 @@ The default theme for Webmin is the Authentic Interface. If Webmin is slow to re
 
 If you prefer to keep the Authentic Interface, you can save some system resources and completely disable any background pulling by opening browser console (F12) and executing:
 
-~settings_side_slider_background_refresh_time = 0;
-theme.config.save();
+  settings_side_slider_background_refresh_time = 0;
+    theme.config.save();
