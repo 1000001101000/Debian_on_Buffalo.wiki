@@ -149,3 +149,14 @@ I circumvented this problem by adding the following udev rule as suggested in th
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=855203  
   
   KERNEL=="rtc0", RUN+="/sbin/hwclock --rtc=$root/$name --hctosys"
+
+== Webmin UI ==
+
+You can install Webmin on Debian if you prefer to have a user interface (UI) to perform actions on the device. Steps can be found at https://www.webmin.com/deb.html. 
+
+The default theme for Webmin is the Authentic Interface. If Webmin is slow to respond, you may need to switch to a lightweight theme, such as the Gray Framed theme or even the legacy theme. https://doxfer.webmin.com/Webmin/Change_Language_and_Theme
+
+If you prefer to keep the Authentic Interface, you can save some system resources and completely disable any background pulling by opening browser console (F12) and executing:
+
+~ settings_side_slider_background_refresh_time = 0;
+theme.config.save();
