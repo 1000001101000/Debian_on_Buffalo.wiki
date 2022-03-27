@@ -160,3 +160,5 @@ If you prefer to keep the Authentic Interface, you can save some system resource
 
   settings_side_slider_background_refresh_time = 0;
     theme.config.save();
+
+You can set up automatic security updates in Webmin by following these steps: https://guides.wp-bullet.com/configure-automatic-security-updates-with-webmin/
