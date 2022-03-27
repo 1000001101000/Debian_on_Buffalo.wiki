@@ -51,6 +51,7 @@ java -jar acp_commander.jar -t <device ip address> -pw <your admin password> -xf
 The file transfer function of acp_commander hasn't been tested with all models yet. If it doesn't work you can try using python's http server to serve the files to the device following this example:
 [Example:-Loading-installer-files-using-stock-firmware](https://github.com/1000001101000/Debian_on_Buffalo/wiki/Example:-Loading-installer-files-using-stock-firmware)
 
+NOTE: If you run the above command and your device is not found on the network, you may need to temporarily disable your firewall.
 
 ## Option 2: Load files onto device manually ##
 If you do not plan to re-use the partitions and raid arrays provided by the stock firmware you will need to create a suitable boot volume. This must meet the following requirements.
