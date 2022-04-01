@@ -162,3 +162,5 @@ If you prefer to keep the Authentic Interface, you can save some system resource
     theme.config.save();
 
 You can set up automatic security updates in Webmin by following these steps: https://guides.wp-bullet.com/configure-automatic-security-updates-with-webmin/
+
+Here's a good tutorial for automatic updates via the CLI: https://www.linode.com/docs/guides/how-to-configure-automated-security-updates-debian/
