@@ -1,19 +1,15 @@
 I'm still struggling with a good way to organize this information...
 
 ### Devices with 64MB Memory (LS-XL, LS-CHLv2 and LS-WTGL) ###
-The installer runs in a ram disk which requires ~20MB of memory and the install process itself requires another ~64MB of memory to run which results in devices with less that ~80MB of ram to need constant swap usage to operate the installer.
+The installer runs in a ram disk which requires ~20MB of memory and the install process itself requires another ~64MB of memory to run which results in devices with less that ~80MB of ram to need constant swap usage to operate the installer. With recent installer versions this eventually results in the installer locking up or crashing. 
 
-I made some tweaks to the installer to allow it to start using swap earlier than normal to prevent it from crashing but this requires the use of a drive that already has a swap partition to function.
-
-This results in an installation process that works but takes an extremely long time (12 hours+). Despite the long installation process these devices run reasonably well once the install completes.
+For these devices you can still use the "debootstrap" method to install debian. 
 
 ### Terastation III Devices (TS-XL, TS-RXL and TS-WXL) ###
 These Devices are based on the MV78100 SoC which is supported by the Linux kernel but is not enabled by the kernel provided by Debian. They rely on a custom kernel which is configured to enable MV78100 support and patched to allow the Terastation's PCI SATA and RTC to work properly. These kernel packages are hosted in the /PPA directory of this project, the installer images handle setting up APT include this repository automatically.
 
 ### Orion/MV78100 Devices using PCI SATA: Terastation II/III (TS-HTGL, TS-RHGL, TS-XL and TS-RXL) ###
-There were large changes made to how PCI is handled in Linux 4.13 which seems to have broken PCI support for the older, non-device tree devices running on Orion/MV78100 SoCs. I'm looking into how to correct this, though I'm not much of a kernel developer. In the meantime I've packaged the last 4.12 kernel for use in the Debian Buster installer for these devices. 
-
-At the end of the install process the install will pick the appropriate kernel for the device, install it, and configure apt for updates.
+These devices do not have "device-tree" support in the linux kernel and are affected by some minor issues regarding non-device-tree devices. Specifically the mv_sata driver will only work if compiled into the kernel rather than loaded as a module. I have made that change for the custom kernel which the install process uses for these devices. 
 
 ### All Terastations (except the TS1200D) and the Linkstation Pro (LS-GL) ###
 These devices use an on-board microcontroller to manage some of their hardware functions. Generally, the older the devices is the more that is controlled by the microcontroller. Some of the things controlled by the microcontroller include:
