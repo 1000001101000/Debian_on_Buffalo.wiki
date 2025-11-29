@@ -10,13 +10,13 @@ Instead of booting the device into the Debian Installer, this method generates a
 </ul>
 
 == Prerequisites ==
-This method is based around debootstrap which is a Debian tool, it has been tested in Debian 9 and Debian 10. It should work from a Debian live environment or VM and may work from other Debian based distros like Ubuntu. It also depends on having access to most of this repository rather than just the installer files so you'll want to start by cloning the repo. 
+This method is based around debootstrap which is a Debian  tool, I typically test it using the latest Debian Stable version though it should work on any system that provides a debootstrap package and qemu support. I've reworked the script to download what it needs from the rep automatically so it is no longer required to clone the repo, you can simply download the script and run it:
 
 To prepare run the following:
 
   apt-get install qemu-user-static debootstrap qemu-system-arm
-  git clone --depth 1 https://github.com/1000001101000/Debian_on_Buffalo
-  cd Debian_on_Buffalo/Tools/debootstrap
+  wget https://github.com/1000001101000/Debian_on_Buffalo/raw/refs/heads/master/Tools/debootstrap/generate_disk_image.sh
+  chmod +x generate_disk_image.sh
 
 == Prepare the script ==
 The script is named <b>generate_disk_image.sh</b> before Running the script you need to adjust some of the variables at the beginning to match your device and desired setup.
