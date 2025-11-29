@@ -129,11 +129,24 @@ I've reworked the script to prompt for everything it needs, in most cases it sho
 |}
 Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
 
-Note: The LS500 entries are for creating an image which can run from within the stock firmware via chroot
 
 == Create the image and write it to a disk ==
 Once all the variables have been set you can run the script:
   ./generate_disk_image.sh
+  Enter model string [Buffalo Linkstation LS220D]: 
+  Enter debian version [trixie]: 
+  Enter default username [debian]: 
+  Enter password: 
+  Repeat password: 
+  Enter root password: 
+  Repeat root password: 
+  Enter desired hostname [debian]: 
+  Setup system partitions for RAID? [Y]: 
+  Process started, logging output to debian_trixie_armhf.log
+  running debootstrap
+  I: Target architecture can be executed
+  I: Retrieving InRelease 
+  I: Checking Release signature
 
 Although it is usually faster than running natively on the device, the second stage runs under qemu and takes several minutes.
 
