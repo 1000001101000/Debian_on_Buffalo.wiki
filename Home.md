@@ -7,4 +7,9 @@ I'm working on moving the documentation for this project to the wiki to make it 
 [Running the installer](Running-the-installer)  
   
 [Post Installation Options](Post-Installation-Options)  
-  
+
+ 
+ 
+
+
+[Alternate-install-method-via-debootstrap-script](Alternate-install-method-via-debootstrap-script)
