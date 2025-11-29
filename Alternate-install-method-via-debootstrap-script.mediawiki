@@ -114,18 +114,6 @@ I've reworked the script to prompt for everything it needs, in most cases it sho
 |-
 |Buffalo/Revogear Kurobox Pro
 |armel
-|-
-|Buffalo Linkstation LS510D
-|armhf
-|-
-|Buffalo Linkstation LS520D
-|armhf
-|-
-|Buffalo Linkstation LS710D
-|arm64
-|-
-|Buffalo Linkstation LS720D
-|arm64
 |}
 Note: "Buffalo Nas WXL" refers to all Terastation III models (Ts-WXL, TS-XL and TS-RXL)
 
@@ -148,7 +136,8 @@ Once all the variables have been set you can run the script:
   I: Retrieving InRelease 
   I: Checking Release signature
 
-Although it is usually faster than running natively on the device, the second stage runs under qemu and takes several minutes.
+
+The process will now give some generic error messages if one of the steps fail. The detailed output from all the commands can be found in the log file created by the process. 
 
 Once the script finishes you will have a disk image file named <b>debian_$distro_$arch.img</b>
 
