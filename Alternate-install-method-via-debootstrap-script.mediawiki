@@ -16,6 +16,7 @@ To prepare run the following:
 
   apt-get install qemu-user-static debootstrap qemu-system-arm
   wget https://github.com/1000001101000/Debian_on_Buffalo/raw/refs/heads/master/Tools/debootstrap/generate_disk_image.sh
+  wget https://github.com/1000001101000/Debian_on_Buffalo/raw/refs/heads/master/Tools/debootstrap/functions.sh
   chmod +x generate_disk_image.sh
 
 == Prepare the script ==
